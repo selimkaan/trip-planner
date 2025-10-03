@@ -1,0 +1,497 @@
+.trip-detail-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #2DC44D;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Header */
+.trip-header {
+  background: #2DC44D;
+  padding: 4px 30px 12px;
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  z-index: 10;
+}
+
+.brand-title {
+  color: white;
+  font-size: 28px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.56px;
+}
+
+.page-title {
+  color: white;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+/* Trip Info Card */
+.trip-info-card {
+  margin: 19px 16px 16px;
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trip-info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.trip-main-info {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.trip-title {
+  flex: 1;
+  color: black;
+  font-size: 24px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 36px;
+  margin: 0;
+  max-width: 174px;
+}
+
+.trip-main-image {
+  width: 121px;
+  height: 121px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.trip-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trip-dates-guests {
+  background: white;
+  border: 1px solid #757575;
+  border-radius: 24px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 36px;
+  color: black;
+  width: fit-content;
+}
+
+.separator {
+  color: #939D9A;
+  margin: 0 4px;
+}
+
+.trip-created {
+  color: #757575;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+/* Map */
+.trip-map {
+  position: relative;
+  margin: 0 16px;
+  height: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.trip-map img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.map-pins {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.map-pin {
+  position: absolute;
+}
+
+.map-pin:nth-child(1) {
+  top: 50px;
+  left: 100px;
+}
+
+.map-pin:nth-child(2) {
+  top: 100px;
+  right: 100px;
+}
+
+.map-pin:nth-child(3) {
+  bottom: 80px;
+  right: 50px;
+}
+
+.map-pin:nth-child(4) {
+  bottom: 60px;
+  left: 120px;
+}
+
+/* Itinerary Section */
+.itinerary-section {
+  margin: 16px 16px 0;
+  background: white;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  min-height: 400px;
+}
+
+.section-header {
+  padding: 26px 26px 0;
+  border-bottom: 1px solid #939D9A;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-header h2 {
+  color: black;
+  font-size: 24px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 36px;
+  margin: 0;
+}
+
+.destination-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-bottom: 1px solid black;
+  width: fit-content;
+}
+
+.destination-number {
+  width: 20px;
+  height: 20px;
+  background: black;
+  border-radius: 50%;
+  color: white;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.destination-tab span {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 34.29px;
+}
+
+/* Itinerary Content */
+.itinerary-content {
+  padding: 24px;
+}
+
+.destination-header {
+  margin-bottom: 32px;
+}
+
+.destination-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 16px;
+}
+
+.destination-circle {
+  width: 24px;
+  height: 24px;
+  background: #2DC44D;
+  border-radius: 50%;
+  color: white;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.destination-details {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.destination-name {
+  color: black;
+  font-size: 18px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 34.29px;
+  letter-spacing: 0.18px;
+}
+
+.destination-duration {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 34.29px;
+}
+
+.destination-description p {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.14px;
+  margin: 0 0 4px 0;
+}
+
+.read-more {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0.14px;
+  cursor: pointer;
+}
+
+/* Day Details */
+.day-detail {
+  background: #F1F1F1;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 24px 0;
+  position: relative;
+}
+
+.day-info p {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.14px;
+  margin: 0 0 8px 0;
+}
+
+.day-date {
+  color: #757575;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.day-info h3 {
+  color: black;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  line-height: 24px;
+  margin: 0 0 8px 0;
+}
+
+/* Itinerary Items */
+.itinerary-item {
+  position: relative;
+  margin: 24px 0;
+}
+
+.connector-line {
+  width: 2px;
+  height: 17px;
+  background: #E4E4E4;
+  position: absolute;
+  left: 26px;
+  top: -24px;
+}
+
+.item-badge {
+  background: #EAF9ED;
+  color: #2DC44D;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  width: fit-content;
+  margin-bottom: 8px;
+  margin-left: 15px;
+}
+
+.transportation-item {
+  background: white;
+  border: 1px solid #E4E4E4;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.transport-icon {
+  width: 48px;
+  height: 48px;
+  background: #F1F1F1;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.transport-info {
+  flex: 1;
+}
+
+.transport-title {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.14px;
+  margin-bottom: 4px;
+}
+
+.transport-details {
+  color: #757575;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.12px;
+}
+
+.accommodation-item {
+  background: white;
+  border: 1px solid #E4E4E4;
+  border-radius: 12px;
+  padding: 12px 10px;
+  display: flex;
+  gap: 17px;
+}
+
+.item-image {
+  width: 94px;
+  height: 94px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+}
+
+.item-rating,
+.item-price,
+.item-guests {
+  color: #757575;
+  font-size: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+}
+
+.item-title {
+  color: black;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.item-details svg {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  color: #343330;
+}
+
+/* Add Button */
+.add-item-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid #E4E4E4;
+  border-radius: 16px;
+  background: white;
+  cursor: pointer;
+  width: fit-content;
+  margin: 24px 0;
+  transition: all 0.2s ease;
+}
+
+.add-item-button:hover {
+  background: #f9f9f9;
+  border-color: #2DC44D;
+}
+
+.add-item-button span {
+  color: black;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+/* Responsive */
+@media (max-width: 390px) {
+  .trip-main-info {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .trip-title {
+    max-width: 100%;
+  }
+  
+  .trip-main-image {
+    width: 100%;
+    height: 200px;
+  }
+  
+  .accommodation-item {
+    flex-direction: column;
+  }
+  
+  .item-image {
+    width: 100%;
+    height: 120px;
+  }
+}
+
